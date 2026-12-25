@@ -1,0 +1,137 @@
+/* Next-Gen Image Converter – admin styles */
+
+.ngic-tab-content {
+	max-width: 960px;
+	margin-top: 16px;
+}
+
+.ngic-status-table th {
+	width: 260px;
+	font-weight: 600;
+}
+
+.ngic-status-table code {
+	margin-left: 8px;
+	word-break: break-all;
+}
+
+.ngic-badge {
+	display: inline-block;
+	min-width: 36px;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-weight: 600;
+	text-align: center;
+}
+
+.ngic-badge--ok {
+	background: #edfaef;
+	color: #00731f;
+}
+
+.ngic-badge--bad {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+.ngic-indent {
+	margin: 2px 0 12px 24px;
+}
+
+.ngic-list {
+	list-style: disc;
+	padding-left: 20px;
+}
+
+/* Bulk convert */
+.ngic-library-table {
+	max-width: 640px;
+	margin-bottom: 20px;
+}
+
+.ngic-library-table th {
+	font-weight: 600;
+}
+
+.ngic-bulk-mode label {
+	line-height: 2;
+}
+
+.ngic-progress {
+	max-width: 640px;
+}
+
+.ngic-progress__bar {
+	height: 22px;
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.ngic-progress__fill {
+	display: block;
+	height: 100%;
+	background: #2271b1;
+	transition: width 0.3s ease;
+}
+
+.ngic-progress__text {
+	margin: 8px 0 4px;
+}
+
+.ngic-bulk-message {
+	font-style: italic;
+}
+
+#ngic-bulk-failed {
+	max-width: 960px;
+	margin-top: 20px;
+}
+
+.ngic-snippet textarea {
+	font-family: Consolas, Monaco, monospace;
+	margin-bottom: 8px;
+}
+
+/* WP admin styles (.button { display: inline-block }) would otherwise override [hidden]. */
+.ngic-wrap [hidden] {
+	display: none !important;
+}
+
+/* Status totals */
+.ngic-totals {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin: 12px 0;
+}
+
+.ngic-total {
+	min-width: 160px;
+	padding: 16px 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.ngic-total__number {
+	display: block;
+	font-size: 26px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: #1d2327;
+}
+
+.ngic-total__label {
+	color: #50575e;
+}
+
+.ngic-opt-table {
+	max-width: 1100px;
+	margin-top: 12px;
+}
+
+.ngic-opt-table td {
+	word-break: break-word;
+}
