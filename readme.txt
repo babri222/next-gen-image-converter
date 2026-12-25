@@ -1,5 +1,5 @@
 === Next-Gen Image Converter ===
-Contributors: babri222
+Contributors: ahmedbabri
 Tags: webp, images, image optimization, picture, performance
 Requires at least: 5.8
 Tested up to: 7.2
